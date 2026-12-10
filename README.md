@@ -31,3 +31,14 @@ select disk 0
 detail disk
 clean all
 ```
+
+```
+; Find Outlook window
+If WinExists("[CLASS:rctrl_renwnd32]") Then
+    ; Restore if minimized
+    WinSetState("[CLASS:rctrl_renwnd32]", "", @SW_RESTORE)
+
+    ; Bring to foreground
+    WinActivate("[CLASS:rctrl_renwnd32]")
+EndIf
+```
