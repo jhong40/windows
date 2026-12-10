@@ -42,3 +42,16 @@ If WinExists("[CLASS:rctrl_renwnd32]") Then
     WinActivate("[CLASS:rctrl_renwnd32]")
 EndIf
 ```
+
+```
+; Find Teams window
+If WinExists("[CLASS:TeamsWebView]") Then
+    WinSetState("[CLASS:TeamsWebView]", "", @SW_RESTORE)
+    WinActivate("[CLASS:TeamsWebView]")
+EndIf
+
+If WinExists("[REGEXPTITLE:.*Microsoft Teams.*]") Then
+    WinSetState("[REGEXPTITLE:.*Microsoft Teams.*]", "", @SW_RESTORE)
+    WinActivate("[REGEXPTITLE:.*Microsoft Teams.*]")
+EndIf
+```
